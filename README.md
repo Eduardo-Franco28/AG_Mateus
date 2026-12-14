@@ -1,18 +1,27 @@
-# Trabalho AG de autenticação
-- Eduardo Franco
-- Edson Fernando
-- Lucas Volpe
+<p align="center">
+  <img src=".github/logo.svg" width="480" alt="Autenticação Mobile">
+</p>
 
-# Descrição do Projeto
+# Autenticação Mobile
 
-- Utiliza navegação do react native
-- Tela de login e cadastro
+App mobile com telas de login, cadastro e início, usando a navegação em pilha do React Navigation.
 
-# Instruções para Rodar o Projeto
+Trabalho em grupo de Eduardo Franco, Edson Fernando e Lucas Volpe.
 
-- npm install
-- npx expo start
+## Stack
 
-# Apoio
+- React Native com Expo e TypeScript
+- React Navigation
 
-- Claude
+## Arquitetura
+
+- `src/pages`: telas de autenticação e início
+- `src/types`: tipos da navegação
+- `src/constants`: valores compartilhados
+
+## Comandos
+
+| Comando | Para que serve |
+| :-- | :-- |
+| `npm install` | instala as dependências |
+| `npx expo start` | inicia o app no Expo |
